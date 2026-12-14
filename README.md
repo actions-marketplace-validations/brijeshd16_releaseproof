@@ -14,6 +14,14 @@ Outputs `evidence.json`, `evidence.md`, and a self-contained `evidence.html` rea
 
 ## Install
 
+Run without installing using [`uvx`](https://docs.astral.sh/uv/guides/tools/):
+
+```bash
+uvx releaseproof collect --release v1.0.0 --out release-pack
+```
+
+Or install with pip:
+
 ```bash
 pip install releaseproof
 ```
